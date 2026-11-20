@@ -17,105 +17,145 @@
     <link rel="stylesheet" href="css/breakpoints.css" />
     <title>Bootstrap</title>
   </head>
+  
   <body>
-    <header class="row pt-5">
-      <h1 class="text-center">Bootstrap</h1>
-    </header>
-    
-    <div class="container">
-      <section class="row pt-5">
-        <div class="col-6 bg-dark text-white p-3">
-          <h2 class="fs-2">About</h2>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quisquam
-            delectus fuga numquam omnis dolore rerum minima nemo, fugiat cumque
-            vel cum quidem beatae fugit qui voluptas tempore odio
-            exercitationem!
-          </p>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">GAMEHUB</a>
+
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link active" href="#">Home</a>
+          <a class="nav-link" href="#games">Games</a>
+          <a class="nav-link" href="#dashboard">Dashboard</a>
         </div>
-        <div class="col-6 bg-secondary p-3">
-          <h2 class="fs-2">About</h2>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quisquam
-            delectus fuga numquam omnis dolore rerum minima nemo, fugiat cumque
-            vel cum quidem beatae fugit qui voluptas tempore odio
-            exercitationem!
-          </p>
-        </div>
-        <div class="col-6 bg-secondary p-3">
-          <h2 class="fs-2">About</h2>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quisquam
-            delectus fuga numquam omnis dolore rerum minima nemo, fugiat cumque
-            vel cum quidem beatae fugit qui voluptas tempore odio
-            exercitationem!
-          </p>
-        </div>
-        <div class="col-6 bg-dark text-white p-3">
-          <h2 class="fs-2">About</h2>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quisquam
-            delectus fuga numquam omnis dolore rerum minima nemo, fugiat cumque
-            vel cum quidem beatae fugit qui voluptas tempore odio
-            exercitationem!
-          </p>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <section class="hero p-5 rounded mb-5">
+        <h1>Welcome to GameHub</h1>
+        <p>Discover games, save your favorites and track your gaming stats.</p>
+        <a href="#games" class="btn btn-primary">Explore Games</a>
+      </section>
+
+      <section id="dashboard" class="mb-5">
+        <h2 class="mb-4">Your Dashboard</h2>
+
+        <div class="row g-3">
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 rounded">
+              <h3>12</h3>
+              <p>Total Games</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 rounded">
+              <h3 id="favoriteCount">0</h3>
+              <p>Favorite Games</p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="stat-card p-4 rounded">
+              <h3>45h</h3>
+              <p>Hours Played</p>
+            </div>
+          </div>
+
         </div>
       </section>
 
-      <section class="row mt-5 justify-content-around">
-        <div class="col-3">
-          <div class="card img-fluid">
-            <img src="img/dog.jpg" class="card-img-top" alt="..." />
-            <div class="card-body">
-              <h5 class="card-title">Card title</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
-              <a href="#" class="btn btn-primary">Go somewhere</a>
+      <section id="games" class="mb-5">
+
+        <h2 class="mb-4">Popular Games</h2>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card game-card h-100">
+              <img src="img/Minecraft.jpg" class="card-img-top" alt="Minecraft">
+
+              <div class="card-body">
+                <h5 class="card-title">Minecraft</h5>
+                <p class="card-text">Adventure / Sandbox</p>
+                <button class="btn btn-primary favorite-btn">
+                  Add to favorites
+                </button>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="col-3">
-          <div class="card img-fluid">
-            <img src="img/dog.jpg" class="card-img-top" alt="..." />
-            <div class="card-body">
-              <h5 class="card-title">Card title</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
-              <a href="#" class="btn btn-primary">Go somewhere</a>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card game-card h-100">
+              <img src="img/gta5.png" class="card-img-top" alt="GTA">
+
+              <div class="card-body">
+                <h5 class="card-title">GTA V</h5>
+                <p class="card-text">Action / Open World</p>
+                <button class="btn btn-primary favorite-btn">
+                  Add to favorites
+                </button>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="col-3">
-          <div class="card img-fluid">
-            <img src="img/dog.jpg" class="card-img-top" alt="..." />
-            <div class="card-body">
-              <h5 class="card-title">Card title</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
-              <a href="#" class="btn btn-primary">Go somewhere</a>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card game-card h-100">
+              <img src="img/Fortnite.jpg" class="card-img-top" alt="Fortnite">
+
+              <div class="card-body">
+                <h5 class="card-title">Fortnite</h5>
+                <p class="card-text">Battle Royale</p>
+                <button class="btn btn-primary favorite-btn">
+                  Add to favorites
+                </button>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="col-3">
-          <div class="card img-fluid">
-            <img src="img/dog.jpg" class="card-img-top" alt="..." />
-            <div class="card-body">
-              <h5 class="card-title">Card title</h5>
-              <p class="card-text">
-                Some quick example text to build on the card title and make up
-                the bulk of the card's content.
-              </p>
-              <a href="#" class="btn btn-primary">Go somewhere</a>
+
+          <div class="col-md-6 col-lg-3">
+            <div class="card game-card h-100">
+              <img src="img/roblox.png" class="card-img-top" alt="Roblox">
+
+              <div class="card-body">
+                <h5 class="card-title">Roblox</h5>
+                <p class="card-text">Sandbox / Adventure</p>
+                <button class="btn btn-primary favorite-btn">
+                  Add to favorites
+                </button>
+              </div>
             </div>
           </div>
+
         </div>
       </section>
+
     </div>
+
+    <script>
+      const favoriteButtons = document.querySelectorAll(".favorite-btn");
+      const favoriteCount = document.querySelector("#favoriteCount");
+
+      let favorites = 0;
+
+      favoriteButtons.forEach(button => {
+        button.addEventListener("click", () => {
+
+          if (button.textContent === "Add to favorites") {
+            button.textContent = "Remove favorite";
+            favorites++;
+          } else {
+            button.textContent = "Add to favorites";
+            favorites--;
+          }
+
+          favoriteCount.textContent = favorites;
+
+        });
+      });
+    </script>
+
   </body>
 </html>
