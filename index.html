@@ -14,7 +14,7 @@
       integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
       crossorigin="anonymous"
     ></script>
-    <link rel="stylesheet" href="css/breakpoints.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <title>Bootstrap</title>
   </head>
   
@@ -45,7 +45,7 @@
 
           <div class="col-md-4">
             <div class="stat-card p-4 rounded">
-              <h3>12</h3>
+              <h3>4</h3>
               <p>Total Games</p>
             </div>
           </div>
@@ -57,11 +57,15 @@
             </div>
           </div>
 
-          <div class="col-md-4">
-            <div class="stat-card p-4 rounded">
-              <h3>45h</h3>
-              <p>Hours Played</p>
-            </div>
+        </div>
+      </section>
+
+      <section class="mb-5">
+        <div class="stat-card p-4 rounded">
+          <h3>Top 5 Games</h3>
+
+          <div class="chart-container">
+            <canvas id="myChartCanvas"></canvas>
           </div>
 
         </div>
@@ -132,7 +136,7 @@
         </div>
       </section>
 
-    </div>
+      </div>
 
     <script>
       const favoriteButtons = document.querySelectorAll(".favorite-btn");
@@ -154,6 +158,23 @@
           favoriteCount.textContent = favorites;
 
         });
+      });
+
+      const ctx = document.getElementById('myChartCanvas');
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Minecraft', 'GTA V', 'Fortnite', 'Roblox', 'CS2'],
+          datasets: [{
+            label: 'Hours Played',
+            data: [120, 85, 60, 45, 30],
+            borderWidth: 1
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false
+        }
       });
     </script>
 
